@@ -43,10 +43,13 @@ function App() {
     try {
       setLoading(true);
 
-      const res = await fetch("http://localhost:8080/api/file/upload", {
-        method: "POST",
-        body: form,
-      });
+      const res = await fetch(
+        "https://ruya-docs-ocr.onrender.com/api/file/upload",
+        {
+          method: "POST",
+          body: form,
+        }
+      );
 
       const data: {
         data: UploadResponse[] | null;
